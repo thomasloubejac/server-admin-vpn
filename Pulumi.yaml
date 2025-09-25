@@ -1,0 +1,11 @@
+name: vpn
+description: handle infra as code vpn for admins
+runtime:
+  name: python
+  options:
+    toolchain: pip
+    virtualenv: venv
+config:
+  pulumi:tags:
+    value:
+      pulumi:template: python
